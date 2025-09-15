@@ -1,0 +1,56 @@
+{
+  "events": {
+    "sessions": [
+      "1757802187-default-e7912752",
+      "1757802300-default-5d21cbb6",
+      "1757802329-default-4b4dff55",
+      "1757802418-default-3c9d6057",
+      "1757802475-default-074fcc59",
+      "1757802545-default-fee76cd0",
+      "1757802576-default-20b01c34",
+      "1757802602-default-8b619903"
+    ],
+    "sessions_n": 8,
+    "decisions_n": 17,
+    "actions": {
+      "fold": {
+        "count": 8,
+        "pct": 47.06,
+        "avg_size_bb": 0.0,
+        "med_size_bb": 0.0
+      },
+      "raise": {
+        "count": 4,
+        "pct": 23.53,
+        "avg_size_bb": 70.25,
+        "med_size_bb": 43.0
+      },
+      "call": {
+        "count": 5,
+        "pct": 29.41,
+        "avg_size_bb": 12.0,
+        "med_size_bb": 0.0
+      }
+    },
+    "avg_size_bb_all": 20.059,
+    "med_size_bb_all": 0.0,
+    "total_invested_bb": 341.0,
+    "modes_mix": {
+      "optimal/optimal": 17
+    },
+    "notes_avg_to_call": 29.688,
+    "notes_avg_natural_bet": 35.667
+  },
+  "hands": {
+    "hands_n": 0,
+    "bb_total": 0.0,
+    "bb_per_100": 0.0,
+    "allin_spots": 0,
+    "wtsd_pct": 0.0,
+    "w$sd_pct": 0.0,
+    "avg_hand_duration_s": null,
+    "med_hand_duration_s": null,
+    "hours_played": 0.0,
+    "bb_per_hour": null
+  }
+}
